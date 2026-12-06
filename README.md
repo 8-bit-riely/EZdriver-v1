@@ -4,7 +4,7 @@
 
 A portable Windows storage explorer for local drives and folders. No installer needed.
 
-### [Download EZdriver v1 for Windows](https://github.com/8-bit-riely/EZdriver-v1/raw/refs/heads/main/EZdriver-v1-Windows-All-Architectures.zip)
+### [Download EZdriver v1 for Windows](https://github.com/8-bit-riely/EZdriver-v1/releases/download/v1.0.0/EZdriver-v1-Windows-All-Architectures.zip)
 
 x64 · x86 · ARM64 in one ZIP · 709 KB
 
@@ -48,4 +48,4 @@ Get-FileHash .\EZdriver-v1-Windows-All-Architectures.zip -Algorithm SHA256
 
 </details>
 
-[Report an issue](https://github.com/8-bit-riely/EZdriver-v1/issues) · [Release notes](https://github.com/8-bit-riely/EZdriver-v1/releases)
+[Report an issue](https://github.com/8-bit-riely/EZdriver-v1/issues) · [Release notes](https://github.com/8-bit-riely/EZdriver-v1/releases/tag/v1.0.0)
